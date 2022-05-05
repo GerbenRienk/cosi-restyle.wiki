@@ -5,7 +5,7 @@ The LibreClinica User Documentation contains a wide variety of reference informa
 As an open source community we love your feedback and contributions. 
 1. [Monitor and Manage Data](Monitor-and-Manage-Data)
 1. Extract Data
-1. Study Setup
+1. [Study Setup](Study-Setup)
 1. Rules
 1. Users and Roles
 1. Administration
