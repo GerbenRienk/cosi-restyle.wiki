@@ -1,4 +1,4 @@
-#Rules
+# Rules
 
 Rules provide a flexible and powerful way for doing advanced types of validation within the LibreClinica EDC system. LibreClinica’s Rules module has been designed to be flexible, and makes it easy to define, run, and reuse Rules.
 
