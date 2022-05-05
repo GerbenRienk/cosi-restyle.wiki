@@ -1,6 +1,6 @@
 # LibreClinica 1 User Documentation
 
-Welcome! The LibreClinica User Documentation contains a wide variety of reference information, including a Glossary for quick access to definitions of terms used in LibreClinica and throughout the book. The book is written for versions 3.x of the LibreClinica software. We hope you’ll find it useful.
+The LibreClinica User Documentation contains a wide variety of reference information, including a Glossary for quick access to definitions of terms used in LibreClinica and throughout the wiki. The wiki is written for versions 1.x of the LibreClinica software. We hope you’ll find it useful.
 
 As an open source community we love your feedback and contributions. 
 1. [Monitor and Manage Data](Monitor-and-Manage-Data)
