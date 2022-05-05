@@ -1,5 +1,5 @@
 Welcome to the cosi-restyle wiki!
- OpenClinica 3 User Documentation
+# LibreClinica 1 User Documentation
 
 Welcome! The OpenClinica User Documentation contains a wide variety of reference information, including a Glossary for quick access to definitions of terms used in OpenClinica and throughout the book. The book is written for versions 3.x of the OpenClinica software. We hope you’ll find it useful.
 
